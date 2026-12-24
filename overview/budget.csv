@@ -1,0 +1,11 @@
+Category,Item,List price (USD/mo),Budgeted (USD/mo),Months,Amount (USD),Notes
+AI model seats,Claude Ultra,200,232,6,1392,List price plus about 15% for Costa Rica digital-services tax and FX; the $200 plan bills over $230
+AI model seats,Grok Ultra,230,265,6,1590,List price plus about 15% for Costa Rica digital-services tax and FX
+AI model seats,Google AI Ultra,100,115,6,690,List price plus about 15% for Costa Rica digital-services tax and FX
+AI model seats,ChatGPT Pro,200,232,6,1392,List price plus about 15% for Costa Rica digital-services tax and FX
+AI model seats,Rounding to a clean monthly figure,,6,,36,844/mo exact becomes 850/mo
+AI model seats,Subtotal AI model seats,730,850,6,5100,Build work and independent review by a different model
+Compute and infrastructure,Cloud GPU and backtest compute; CI; TLA+ mutant sweeps; domain and security hosting,,317,6,1900,About $317/mo for 6 months
+Applicant time,Solo builder living and full-time open-source safety engineering runway (Costa Rica),,3000,6,18000,Includes income tax on this line as the form asks
+Total,,,,,,25000,6 months; 1 Jan 2027 to 30 Jun 2027
+Minimum viable,AI model seats plus compute and infrastructure only,,,,,7000,5100 + 1900; use only if the form asks for a minimum viable grant
