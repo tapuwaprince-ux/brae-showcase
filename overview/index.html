@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brae: agent-first portfolio infrastructure</title>
+<meta name="description" content="Brae is agent-first portfolio infrastructure: a working product, live in production for 6+ months on its founder's own capital, built so agents get bounded, policy-limited access. By Tapuwa Prince Mombeshora.">
+<meta name="author" content="Tapuwa Prince Mombeshora">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B0C0E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brae: agent-first portfolio infrastructure">
+<meta property="og:description" content="A working product, live in production for 6+ months on its founder's own capital, built so agents get bounded, policy-limited access.">
+<meta property="og:image" content="https://tapuwaprince-ux.github.io/brae-showcase/assets/img/og-brae-showcase.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/brand/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="#top" aria-label="Brae, top of page">
+      <img class="only-dark" src="../assets/brand/a2-mark-phosphor-dark.svg" width="32" height="32" alt="">
+      <img class="only-light" src="../assets/brand/a2-mark-phosphor-light.svg" width="32" height="32" alt="">
+    </a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#proof">Proof</a></li>
+        <li><a href="#safety">Safety</a></li>
+        <li><a href="#pipeline">Pipeline</a></li>
+        <li><a href="#interface">Interface</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#bots">Bots</a></li>
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="btn" id="theme" type="button" aria-pressed="false" hidden>
+      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="5.25"/><path d="M8 2.75v10.5A5.25 5.25 0 0 0 8 2.75z" fill="currentColor"/></svg>
+      <span class="t">light mode</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. Hero: the end game first -->
+<section class="hero" id="top" aria-labelledby="h-hero">
+  <div class="wrap">
+    <img class="lockup only-dark" src="../assets/brand/a2-lockup-mono-BRAE-phosphor-dark.svg" width="158" height="64" alt="Brae">
+    <img class="lockup only-light" src="../assets/brand/a2-lockup-mono-BRAE-phosphor-light.svg" width="158" height="64" alt="Brae">
+    <div class="hero-grid">
+      <div>
+        <h1 id="h-hero">Agent-first portfolio infrastructure</h1>
+        <p class="lead">The end game: agent-first access to Brae, ready for the agent economy. Agents, acting for themselves or for a human, get bounded, policy-limited access to Brae, with every agent deposit bounded by a policy the agent cannot change.</p>
+        <p class="lead">Brae is a production portfolio manager first: live for 6+ months on my own capital across Base and Solana, running 3 scheduled cycles a day with 26 TLA+ safety specs, independent cross-model review, and a fleet of Grok Bots. Brae 2.0 is essentially finished; this phase upgrades and locks it down with extra security so the 3.0 build can start, moving toward fully autonomous, human-out-of-the-loop operation governed by an AI-agent trust system with fail-safes.</p>
+        <div class="hero-links">
+          <a class="btn primary" href="#proof">See the working product</a>
+          <a class="btn" href="#workflow">How Brae is built</a>
+        </div>
+        <p class="byline">
+          <strong>Tapuwa Prince Mombeshora</strong>
+          <span>Agentic Systems Architect and Autonomous AI Systems Builder, remote from Costa Rica</span>
+        </p>
+      </div>
+
+      <div class="card bound" role="group" aria-labelledby="h-bound">
+        <div class="bound-head">
+          <h2 id="h-bound">The end game: bounded access</h2>
+          <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap · not built</span>
+        </div>
+        <div class="bound-row">
+          <div class="bound-col">
+            <div class="node"><b>An agent</b><span>acting for itself</span></div>
+            <div class="node"><b>An agent</b><span>acting for a human</span></div>
+          </div>
+          <span class="flow" aria-hidden="true"></span>
+          <div class="wall">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+            <b>Policy boundary</b>
+            <span class="muted">enforced by the server; the agent cannot change it</span>
+          </div>
+          <span class="flow" aria-hidden="true"></span>
+          <div class="bound-col one">
+            <div class="node brae">
+              <img class="only-dark" src="../assets/brand/a2-mark-phosphor-dark.svg" width="36" height="36" alt="">
+              <img class="only-light" src="../assets/brand/a2-mark-phosphor-light.svg" width="36" height="36" alt="">
+              <div><b>Brae</b><span>every agent deposit bounded by its policy</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="bound-foot">Every agent action recorded in a chained, checkable log.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Working product proof -->
+<section id="proof" aria-labelledby="h-proof">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-proof"><span class="hash" aria-hidden="true">##</span>A working product first</h2>
+      <p>Brae is a production portfolio manager on my own capital across Base and Solana, running for 6+ months on 3 scheduled cycles a day. Working means beating buy-and-hold of Brae's own tokens (and beating BTC too), with every decision executing through to a confirmed trade. Brae 2.0 is essentially finished and live on the 19 Dec 2026 architecture (latest live release 23 Dec 2026); current work is upgrading it with extra security and locking 2.0 down, including arming profit banking, so the 3.0 build can start.</p>
+    </div>
+
+    <div class="board-head">
+      <h3>Where Brae stands</h3>
+      <span class="asof">as of <time datetime="2026-12-24">24 Dec 2026</time></span>
+    </div>
+    <div class="board">
+      <div class="card tile">
+        <span class="chip ok"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M4.8 8.2l2.1 2.1 4.3-4.4" fill="none" stroke="var(--bg-surface-1)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>live</span>
+        <div class="fig">6+<small>months</small></div>
+        <p>In production on Base and Solana, on the founder's own capital.</p>
+      </div>
+      <div class="card tile">
+        <span class="chip ok"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M4.8 8.2l2.1 2.1 4.3-4.4" fill="none" stroke="var(--bg-surface-1)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>live</span>
+        <div class="fig">3<small>cycles a day</small></div>
+        <p>Scheduled cycles at 00:05, 08:05 and 16:05 Costa Rica time. Profit banking arming is part of the current 2.0 lock-down.</p>
+      </div>
+      <div class="card tile">
+        <span class="chip ok"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M4.8 8.2l2.1 2.1 4.3-4.4" fill="none" stroke="var(--bg-surface-1)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>live</span>
+        <div class="fig">9 Dec</div>
+        <p>Staged production release went live 9 Dec 2026; latest live release shipped 23 Dec 2026.</p>
+      </div>
+      <div class="card tile">
+        <span class="chip info"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>live · locking down</span>
+        <div class="fig">Brae 2.0</div>
+        <p>Essentially finished; 2.0 architecture went live in production on 19 Dec 2026. Currently being upgraded with extra security and locked down so 3.0 can start.</p>
+      </div>
+    </div>
+
+    <div class="card cadence" role="group" aria-labelledby="h-cadence">
+      <div class="cadence-head">
+        <h3 id="h-cadence">Costa Rica 3-cycle cadence</h3>
+        <span class="cadence-tz">UTC-6 · every 8 hours</span>
+      </div>
+      <div class="ruler" aria-label="Daily 24-hour cycle schedule in Costa Rica time">
+        <span class="tick" data-align="start" style="left:0.35%">00:05 CR</span>
+        <span class="tick" style="left:33.68%">08:05 CR</span>
+        <span class="tick" style="left:67.01%">16:05 CR</span>
+      </div>
+      <p class="cadence-note">Three fixed daily windows in Costa Rica time. It is not high-frequency trading; today the engine's scheduled cycles decide.</p>
+    </div>
+
+    <div class="notes">
+      <p class="note"><b>Not high-frequency trading.</b>Three scheduled cycles a day, not a stream of orders.</p>
+      <p class="note"><b>Scheduled cycles decide today.</b>Agents do not place trades today; the engine's scheduled cycles decide. The goal is human out of the loop, with the system's own AI agents deciding inside a trust system with fail-safes.</p>
+      <p class="note"><b>No figures here, on purpose.</b>This page publishes no balances, addresses or performance numbers.</p>
+    </div>
+
+    <ol class="tl" aria-label="Milestones">
+      <li>
+        <span class="mk done" aria-hidden="true"><svg viewBox="0 0 19 19" focusable="false"><circle cx="9.5" cy="9.5" r="6.5" fill="currentColor"/></svg></span>
+        <span class="when">6+ months ago</span><b>In production</b>Running on the founder's own capital.
+      </li>
+      <li>
+        <span class="mk done" aria-hidden="true"><svg viewBox="0 0 19 19" focusable="false"><circle cx="9.5" cy="9.5" r="6.5" fill="currentColor"/></svg></span>
+        <time datetime="2026-12-09">9 Dec 2026</time><b>Staged production release</b>Went live in production in staged release scripts.
+      </li>
+      <li>
+        <span class="mk done" aria-hidden="true"><svg viewBox="0 0 19 19" focusable="false"><circle cx="9.5" cy="9.5" r="6.5" fill="currentColor"/></svg></span>
+        <time datetime="2026-12-19">19 Dec 2026</time><b>Brae 2.0 live</b>2.0 architecture went live in production; latest live release shipped 23 Dec 2026.
+      </li>
+      <li>
+        <span class="mk ready" aria-hidden="true"><svg viewBox="0 0 19 19" focusable="false"><circle cx="9.5" cy="9.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+        <span class="when">In progress</span><b>Upgrading &amp; locking Brae 2.0</b>Extra security and locking 2.0 down (including banking arming) so the 3.0 build can start.
+      </li>
+      <li>
+        <span class="mk plan" aria-hidden="true"><svg viewBox="0 0 19 19" focusable="false"><rect x="4" y="4" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2"/></svg></span>
+        <span class="when">Roadmap</span><b>Autonomous trust &amp; agent access</b>Human out of the loop via an AI-agent trust system with fail-safes, plus bounded external-agent access.
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 3. Safety you can check -->
+<section id="safety" aria-labelledby="h-safety">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-safety"><span class="hash" aria-hidden="true">##</span>Safety you can check</h2>
+      <p>Every mechanism below is built into the system and can be inspected, not promised.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.3 3h7.4L21 8.3v7.4L15.7 21H8.3L3 15.7V8.3z"/><path d="M8 12h8"/></svg>
+        <h3>Fail-closed kill gate</h3>
+        <p>If the gate cannot confirm it is safe to proceed, it stops. It never falls open.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="8" width="8" height="8" rx="2"/><rect x="13.5" y="8" width="8" height="8" rx="2"/><path d="M8 12h8"/></svg>
+        <h3>Hash-chained receipts</h3>
+        <p>Approvals and money events are chained with SHA-256, so a changed or missing record shows.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h10M4 19h7"/><path d="M15.5 16.5l2.2 2.2 3.8-4.2"/></svg>
+        <h3>26 TLA+ formal specifications with 170+ mutant checks</h3>
+        <p>The kill gate, money path, withdrawal safety, sell gate, no-loss guard and deploy flow are formally specified, and deliberately broken mutants confirm the checks catch faults.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M5 16c2.5-6 4.5-9 6.5-9 2.4 0 .3 6 2.4 6 1.300 0 2-1.500 2.800-2.500.8 1.700 1.500 2.500 3.300 2.500"/></svg>
+        <h3>AI-agent trust system (in design)</h3>
+        <p>Being built with hard fail-safes so money-boundary actions can run autonomously and safely without human sign-off. Not built yet.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="7.500" cy="8" r="3"/><circle cx="16.500" cy="8" r="3"/><path d="M2.500 19c.5-3 2.300-4.500 5-4.500s4.500 1.500 5 4.500M12.500 15.200c.9-.5 2.200-.7 4-.7 2.700 0 4.500 1.500 5 4.500"/></svg>
+        <h3>Independent review</h3>
+        <p>Every build is reviewed by a different model from the one that built it.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="13" height="10" rx="2"/><rect x="8" y="10" width="13" height="10" rx="2"/></svg>
+        <h3>Full rehearsal before production</h3>
+        <p>Release scripts are rehearsed end to end on a copy of production before they touch it.</p>
+      </div>
+    </div>
+    <div class="callout" role="note">
+      <b>Server-side limits are what count, not prompt budgets.</b>
+      <p>A limit written into an agent's instructions is not enforced; a limit enforced by the server is.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Build pipeline -->
+<section id="pipeline" aria-labelledby="h-pipeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-pipeline"><span class="hash" aria-hidden="true">##</span>Build pipeline and staged production deploy</h2>
+      <p>A change moves through nine steps. Agents spec, build and review; human sign-off and staged deploys are the current interim control while the autonomous AI-agent trust system is built. Pick a step to read what happens there.</p>
+    </div>
+
+    <div class="lanes" aria-hidden="true">
+      <span>Agents build and review</span><span>Checks and rehearsal</span><span>Interim gate and deploy</span><span>Live check</span>
+    </div>
+    <ol class="pipe" aria-label="Build pipeline, nine steps in order">
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">01</span><span class="lbl">Spec writer</span><span class="det">Maps every code path and test</span></button></li>
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">02</span><span class="lbl">Builder seat</span><span class="det">Builds to the spec</span></button></li>
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">03</span><span class="lbl">Independent reviewer</span><span class="det">A different model from the builder</span></button></li>
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">04</span><span class="lbl">CI</span><span class="det">Automated tests</span></button></li>
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">05</span><span class="lbl">Scratch rehearsal</span><span class="det">Full run on a copy of production</span></button></li>
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">06</span><span class="lbl">Interim approval</span><span class="det">Current human sign-off gate</span></button></li>
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">07</span><span class="lbl">Staged release scripts</span><span class="det">Recorded proof per stage</span></button></li>
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">08</span><span class="lbl">Deploy</span><span class="det">Staged rollout, each step checked</span></button></li>
+      <li><button class="pnode" type="button" aria-pressed="false"><span class="num">09</span><span class="lbl">First-cycle probes</span><span class="det">Check the first live cycle</span></button></li>
+    </ol>
+    <div class="card ppanel" id="ppanel" aria-live="polite">
+      <div>
+        <span class="step"></span>
+        <h3></h3>
+        <p class="ptext"></p>
+        <dl>
+          <dt>Who acts</dt><dd class="pwho"></dd>
+          <dt>Part of</dt><dd class="plane"></dd>
+        </dl>
+      </div>
+      <div class="pnav">
+        <button class="btn" id="pprev" type="button" aria-label="Previous step">←</button>
+        <button class="btn" id="pnext" type="button" aria-label="Next step">→</button>
+      </div>
+    </div>
+
+    <div class="two">
+      <div class="card">
+        <h3>Staged production deploy, 9 Dec 2026</h3>
+        <ol class="stages">
+          <li><span class="id">S0</span><span>Start check</span></li>
+          <li><span class="id">S1</span><span>Clean extract of the release</span></li>
+          <li><span class="id">S2</span><span>Fresh pins on the release</span></li>
+          <li><span class="id">S3</span><span>Rehearsal run</span></li>
+          <li><span class="id">S4</span><span>Deploy</span></li>
+          <li><span class="id">S5</span><span>Checks right after the deploy</span></li>
+          <li><span class="id">S6</span><span>Post-deploy verification checks</span></li>
+          <li><span class="id">S7</span><span>First-cycle check</span></li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>How it is maintained</h3>
+        <ul class="rows">
+          <li>
+            <div><b>Private operator dashboard &amp; test suite</b><span class="d">Brae's private operator dashboard (Mission Control) tracks live state and maintenance across 600+ unit test files, smoke checks and static ratchets.</span></div>
+            <span class="chip ok"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M4.8 8.2l2.1 2.1 4.3-4.4" fill="none" stroke="var(--bg-surface-1)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>working today</span>
+          </li>
+          <li>
+            <div><b>Brae 2.0</b><span class="d">Essentially finished, evolving the existing engine in place without a rewrite. Architecture went live in production on 19 Dec 2026; currently being upgraded with extra security and locked down so 3.0 can start.</span></div>
+            <span class="chip info"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>locking 2.0</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Brae 2.0 interface -->
+<section id="interface" aria-labelledby="h-interface">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-interface"><span class="hash" aria-hidden="true">##</span>Brae 2.0 interface: design concepts</h2>
+      <p>Brae's private operator dashboard (Mission Control) and investor views exist as the private desk and as these Brae 2.0 design concepts. Figures, addresses and hashes are left blank on purpose.</p>
+    </div>
+    <div class="shots">
+      <figure class="card shot wide">
+        <figcaption><b>Admin: private operator dashboard (Mission Control)</b>
+          <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>design concept</span>
+        </figcaption>
+        <a class="view" href="../assets/img/concept-admin-mission-control.webp" target="_blank" rel="noopener">
+          <img src="../assets/img/concept-admin-mission-control.webp" width="1440" height="3791" loading="lazy" decoding="async" alt="Design concept of Brae's private operator dashboard (Mission Control): engine state, read-only safety values, portfolio value, requests to the engine and a risk dial. All figures are blank.">
+        </a>
+        <span class="open">Top of the screen shown. Select the image to open the full concept.</span>
+      </figure>
+      <figure class="card shot">
+        <figcaption><b>Investor home</b>
+          <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>design concept</span>
+        </figcaption>
+        <a class="view" href="../assets/img/concept-investor-home.webp" target="_blank" rel="noopener">
+          <img src="../assets/img/concept-investor-home.webp" width="1104" height="1756" loading="lazy" decoding="async" alt="Design concept of the Brae 2.0 investor home: position, on-chain checks, deposit steps and the risk dial preview. All figures are blank.">
+        </a>
+        <span class="open">Select the image to open the full concept.</span>
+      </figure>
+      <figure class="card shot whole">
+        <figcaption><b>Risk dial</b>
+          <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>design concept</span>
+        </figcaption>
+        <a class="view" href="../assets/img/concept-risk-dial.webp" target="_blank" rel="noopener">
+          <img src="../assets/img/concept-risk-dial.webp" width="1104" height="1097" loading="lazy" decoding="async" alt="Design concept of the Brae 2.0 risk dial: a read-only preview of the steady, balanced and bold settings. All figures are blank.">
+        </a>
+        <span class="open">Select the image to open the full concept.</span>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Roadmap -->
+<section id="roadmap" aria-labelledby="h-roadmap">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-roadmap"><span class="hash" aria-hidden="true">##</span>On the horizon &amp; roadmap</h2>
+      <p>Brae 2.0 is essentially finished; current work upgrades and locks it down with extra security so the 3.0 build can start. Regime evaluation, a bounded adaptive layer and offline alpha tuning are decided and on the roadmap to be built.</p>
+    </div>
+    <div class="grid g2 horizon">
+      <div class="card">
+        <span class="chip info"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>in progress · locking 2.0</span>
+        <h3>Upgrading &amp; locking Brae 2.0</h3>
+        <p>Adding extra security, arming profit banking as part of locking the existing system, and locking 2.0 down so the 3.0 build can start.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap · Brae 3.0</span>
+        <h3>Real token fundamentals, walk-forward backtester &amp; black-swan guards</h3>
+        <p>Real token fundamentals: structured checks of each token's revenue and usage, trading-pool health, security and holders, code activity, and live market intelligence, so a risk decision depends on whether the token itself is sound, not on price moves alone. Also a leakage-safe walk-forward backtest engine, and fail-closed black-swan guards (USDC depeg, chain halt, oracle quorum, LP-token burn, heartbeat gap), with those guard events shown on Brae's private operator dashboard.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap · decided</span>
+        <h3>Regime evaluation &amp; adaptive layer</h3>
+        <p>Regime evaluation, a bounded adaptive layer and offline alpha tuning, decided and on the roadmap to be built.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap · end goal</span>
+        <h3>Autonomous AI-agent trust system</h3>
+        <p>Replacing interim human approval gates with an AI-agent trust system and hard fail-safes so Brae operates fully autonomously, human out of the loop. Not built yet.</p>
+      </div>
+    </div>
+
+    <div class="board-head">
+      <h3>End game: bounded access for external agents</h3>
+      <span class="asof">roadmap · not built yet</span>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap</span>
+        <h3>Connectors (MCP)</h3>
+        <p>Tools an agent can call to reach Brae through a defined interface.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap</span>
+        <h3>Agent identity</h3>
+        <p>Know which agent is asking, and which human or entity stands behind it.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap</span>
+        <h3>Trust and reputation scoring</h3>
+        <p>Score agents on their record before widening what they may do.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap</span>
+        <h3>Security and custody limits</h3>
+        <p>Enforced server-side, so an agent cannot change its own policy.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>roadmap</span>
+        <h3>Audit trails</h3>
+        <p>Every agent action recorded in a chained, checkable log.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>ecosystem watch</span>
+        <h3>Payment rails</h3>
+        <p>Watching, not integrated: x402 (receive-side only), UCP, and the Visa and Mastercard agent programs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. The bots -->
+<section id="bots" aria-labelledby="h-bots">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-bots"><span class="hash" aria-hidden="true">##</span>The bots that build and run Brae</h2>
+      <p>A fleet of Grok Bots handles routing, verification, research and operations. None of them places a trade.</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Gates and pipeline</h3>
+        <ul class="rows">
+          <li><div><b>Doc · Fleet Operator</b><span class="d">Routes work, verifies results, owns the routines, and holds the push and sign gates.</span></div></li>
+          <li><div><b>Brae Pipeline Ops</b><span class="d">Watches the engine's scheduled runs.</span></div></li>
+          <li><div><b>DR · Deep Research</b><span class="d">Deep dives on money, security and new rules.</span></div></li>
+          <li><div><b>Lienzo</b><span class="d">UI/UX design for Brae 2.0.</span></div></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Research and operations swarm</h3>
+        <ul class="rows">
+          <li><div><b>Brae Conductor</b><span class="d">Keeps the swarm's cadence.</span></div></li>
+          <li><div><b>Brae Scout</b><span class="d">Ranks AI-agent token candidates on Base and Solana.</span></div></li>
+          <li><div><b>Brae Token Finder</b><span class="d">Finds live tokens on Base and Solana.</span></div></li>
+          <li><div><b>Brae Bookkeeper</b><span class="d">Portfolio health and rebalance proposals; today the engine's scheduled cycles decide, with the system's AI agents set to take over inside the trust system.</span></div></li>
+          <li><div><b>Brae Framing</b><span class="d">Market context.</span></div></li>
+          <li><div><b>Brae Market Health</b><span class="d">Daily scores, each with its source.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. How Brae is built -->
+<section id="workflow" aria-labelledby="h-workflow">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-workflow"><span class="hash" aria-hidden="true">##</span>How Brae is built: multi-model agentic engineering</h2>
+      <p>Brae is built and run by agents from several model families, working in separate roles. The model that builds a change never grades it, and no model reviews its own work.</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Multi-model workflow and independent review</h3>
+        <ol class="hist">
+          <li><span class="when">Spec</span><b>A spec seat maps the change</b><span class="d">The spec names every code path the change touches and the tests that cover it.</span></li>
+          <li><span class="when">Build</span><b>A builder seat writes the change</b><span class="d">The builder works to the spec on a local branch, with tests.</span></li>
+          <li class="now"><span class="when">Review</span><b>A different model reviews it</b><span class="d">Every build is reviewed by a different model from the one that built it, so no single model grades its own work. Findings go back to the builder and the loop repeats until nothing is left to fix.</span></li>
+          <li><span class="when">Check</span><b>Automated tests and rehearsal</b><span class="d">CI, the formal checks and a full rehearsal on a copy of production run before any release.</span></li>
+          <li><span class="when">Operate</span><b>An agent fleet runs the operations</b><span class="d">A fleet of Grok Bots handles routing, verification, research and operations. None of them places a trade.</span></li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Why compute and model credits accelerate the work</h3>
+        <p>Formal verification, walk-forward backtesting and open-source agent-safety tooling are compute-heavy. More compute and model credits let them run more often and at full depth:</p>
+        <ul class="rows">
+          <li><div><b>Formal verification</b><span class="d">Checking the 26 TLA+ safety specs and re-running the 170+ mutant checks after each change, so a broken safety rule is caught before release.</span></div></li>
+          <li><div><b>Walk-forward backtesting</b><span class="d">Running leakage-safe walk-forward backtests across more windows and regimes, so results are tested out of sample rather than fitted to the past.</span></div></li>
+          <li><div><b>Open-source agent-safety tooling</b><span class="d">Packaging, testing and documenting the fail-closed kill gate, the SHA-256 hash-chained receipts and the TLA+ specs so other builders can reuse and harden them.</span></div></li>
+          <li><div><b>Independent review</b><span class="d">Credits across several model families keep a different model available to review each build, so no model reviews its own work.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Compliance and open source -->
+<section id="compliance" aria-labelledby="h-compliance">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-compliance"><span class="hash" aria-hidden="true">##</span>Compliance and open source</h2>
+      <p>Building an ecosystem where autonomous agents can work on-chain reliably and coordinate with each other takes more than one builder. I have been working on Brae for a long time and want it to win, and it only wins if the ecosystem around it thrives and open-source contributors can improve and build on the shared standards.</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Own capital today</h3>
+        <p>Brae operates on its founder's own capital today. Before accepting any third-party or agent-owned capital we will complete a licensing assessment for the jurisdiction we operate from.</p>
+      </div>
+      <div class="card">
+        <span class="chip ok"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M4.8 8.2l2.1 2.1 4.3-4.4" fill="none" stroke="var(--bg-surface-1)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>built now · ready to open source</span>
+        <h3>Built now, ready to open source</h3>
+        <p>The fail-closed kill gate, SHA-256 hash-chained receipts for approvals and money events, and the 26 TLA+ formal specifications with 170+ mutant checks covering the kill gate, money path, withdrawal safety, live-mode guard, sell gate, no-loss guard, and deploy flow.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>near-term · open-sourced once finished</span>
+        <h3>Near-term roadmap</h3>
+        <p>The leakage-safe walk-forward backtest engine, fail-closed black-swan guards (USDC depeg, chain halt, oracle quorum, LP-token burn, heartbeat gap), and the AI-agent trust system with hard server-side fail-safes (custody limits an agent cannot modify, agent gate and approval tooling, and chained audit trails).</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>longer-term roadmap</span>
+        <h3>Agent-to-agent protocols</h3>
+        <p>Protocols that make working on-chain reliable and let agents coordinate safely, open-sourced so other builders and contributors can harden and extend them and everyone can thrive.</p>
+      </div>
+      <div class="card">
+        <h3>What stays private</h3>
+        <p>Proprietary trading strategy, signal logic, and personal edge and alpha stay private.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Contact -->
+<section id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-contact"><span class="hash" aria-hidden="true">##</span>Contact</h2>
+      <p>Tapuwa Prince Mombeshora, remote from Costa Rica.</p>
+    </div>
+    <div class="links">
+      <a class="card link" href="https://github.com/tapuwaprince-ux" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6M13.500 4l-3 16"/></svg>
+        <span><b>github.com/tapuwaprince-ux</b><span>GitHub (main repo private)</span></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="card link" href="https://x.com/particleaccel" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        <span><b>@particleaccel</b><span>X · x.com/particleaccel</span></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="card link" href="mailto:tapuwa@mail.grokbot.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+        <span><b>tapuwa@mail.grokbot.com</b><span>Email</span></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img class="only-dark" src="../assets/brand/a2-lockup-mono-BRAE-phosphor-dark.svg" width="89" height="36" alt="Brae">
+      <img class="only-light" src="../assets/brand/a2-lockup-mono-BRAE-phosphor-light.svg" width="89" height="36" alt="Brae">
+    </div>
+    <div>
+      <p>Status as of 24 Dec 2026. Interface images are design concepts with figures left blank.</p>
+      <p>Nothing on this page is an offer or invitation to invest. Brae operates on its founder's own capital.</p>
+      <p>A static page: no trackers, no cookies, no outside requests. Fonts are JetBrains Mono and Space Grotesk, under the SIL Open Font License 1.1.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
