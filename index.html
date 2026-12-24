@@ -465,6 +465,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="h-compliance"><span class="hash" aria-hidden="true">##</span>Compliance and open source</h2>
+      <p>Building an ecosystem where autonomous agents can work on-chain reliably and coordinate with each other takes more than one builder. I have been working on Brae for a long time and want it to win, and it only wins if the ecosystem around it thrives and open-source contributors can improve and build on the shared standards.</p>
     </div>
     <div class="grid g2">
       <div class="card">
@@ -472,8 +473,23 @@
         <p>Brae operates on its founder's own capital today. Before accepting any third-party or agent-owned capital we will complete a licensing assessment for the jurisdiction we operate from.</p>
       </div>
       <div class="card">
-        <h3>What we plan to open-source</h3>
-        <p>The gate, approval and receipt tooling our agents use to hand work to each other with an audit trail, starting with the formal specs for our kill switch. Not our trade logic.</p>
+        <span class="chip ok"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M4.8 8.2l2.1 2.1 4.3-4.4" fill="none" stroke="var(--bg-surface-1)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>built now · ready to open source</span>
+        <h3>Built now, ready to open source</h3>
+        <p>The fail-closed kill gate, SHA-256 hash-chained receipts for approvals and money events, and the 26 TLA+ formal specifications with 170+ mutant checks covering the kill gate, money path, withdrawal safety, live-mode guard, sell gate, no-loss guard, and deploy flow.</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>near-term · open-sourced once finished</span>
+        <h3>Near-term roadmap</h3>
+        <p>The leakage-safe walk-forward backtest engine, fail-closed black-swan guards (USDC depeg, chain halt, oracle quorum, LP-token burn, heartbeat gap), and the AI-agent trust system with hard server-side fail-safes (custody limits an agent cannot modify, agent gate and approval tooling, and chained audit trails).</p>
+      </div>
+      <div class="card">
+        <span class="chip plan"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2" y="2" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>longer-term roadmap</span>
+        <h3>Agent-to-agent protocols</h3>
+        <p>Protocols that make working on-chain reliable and let agents coordinate safely, open-sourced so other builders and contributors can harden and extend them and everyone can thrive.</p>
+      </div>
+      <div class="card">
+        <h3>What stays private</h3>
+        <p>Proprietary trading strategy, signal logic, and personal edge and alpha stay private.</p>
       </div>
     </div>
   </div>
